@@ -1,0 +1,20 @@
+{
+  "place": "none",
+  "title": "File peek",
+  "overlay": { "width": 560, "height": 420 },
+  "link_handlers": [
+    {
+      "kind": "file",
+      "pattern": "\\.[A-Za-z0-9]{1,12}(?:[:#].*)?$"
+    }
+  ],
+  "palette": [
+    {
+      "title": "Open file from terminal",
+      "command": "mod.open",
+      "args": { "name": "file-peek" },
+      "words": "file open markdown md terminal bare filename preview",
+      "group": "Files"
+    }
+  ]
+}

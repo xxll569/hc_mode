@@ -1,0 +1,11 @@
+/AGENTS.md
+/CLAUDE.md
+/upstream/
+/screenshots/
+/config/*
+!/config/my-main.json
+node_modules/
+gpui-kit.d.ts
+jsconfig.json
+*.error
+.env*

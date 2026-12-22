@@ -1,0 +1,12 @@
+{
+  "place": "none",
+  "palette": [
+    {
+      "title": "Open Git Graph tab",
+      "command": "tab.new",
+      "args": { "mod": "git-graph", "name": "Git" },
+      "words": "git graph manygit repos commit diff",
+      "group": "Git"
+    }
+  ]
+}
