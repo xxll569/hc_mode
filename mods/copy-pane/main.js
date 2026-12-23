@@ -3,9 +3,8 @@ import { h_flex } from "gpui-base";
 import { notify, panes, props, run, theme, home } from "herdr";
 
 function hcId(address) {
-  const addr = String(address ?? "").trim();
-  const id = addr.split("/").pop() ?? "";
-  return /^t[0-9a-z]+$/i.test(id) ? `hc terminal ${addr}` : "";
+  const id = String(address ?? "").trim().split("/").pop() ?? "";
+  return /^t[0-9a-z]+$/i.test(id) ? `hc terminal ${id}` : "";
 }
 
 function icon(p, size, color) {

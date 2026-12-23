@@ -26,7 +26,7 @@ hc_mode/
 
 | 模组 | 来源 | 用途与核心改动 | 说明文档 |
 |---|---|---|---|
-| **copy-pane** | 克隆自内置 `sheet-pane` | 悬停窗格标题栏右上角出现复制按钮，本地复制 `hc terminal t14`、远程复制 `hc terminal server/t22` | [mods/copy-pane/README.md](mods/copy-pane/README.md) |
+| **copy-pane** | 克隆自内置 `sheet-pane` | 悬停窗格标题栏右上角出现复制按钮，统一复制 `hc terminal t15`（不带远程主机名前缀） | [mods/copy-pane/README.md](mods/copy-pane/README.md) |
 | **file-peek** | 全新自研（纯 JS） | `Ctrl+左键` 路径或 `Alt+O` 扫屏幕（支持折行中文裸文件名、列表上下键自动跟随滚动与二进制文件），居中大窗看 Markdown/代码/本地及远程图片（含真实比例与缩放），全图标顶栏（下载/复制勾选 1.5 秒后自动恢复）及远程 4 MB 分块下载（支持选目录保存） | [mods/file-peek/README.md](mods/file-peek/README.md) |
 | **git-graph** | 拉取 `rabeeh-ta/herdr-git-graph` 并改造 | 增加 Windows PowerShell 版 Manygit 扫描与 `Fetch all`、点击文件弹出居中大窗 Diff（支持 untracked）、修复 `window` 遮蔽、优化并发队列与只查一次 `rev-parse` 提速、默认扫 2 层、命令面板支持新开独立 Git 标签页 | [mods/git-graph/README.md](mods/git-graph/README.md) |
 | **sheet-tabs-graph** | 克隆自内置 `sheet-tabs` | 右上角隐藏/移除 `Changes` 按钮，新增 `Git` 面板切换按钮 | [mods/sheet-tabs-graph/README.md](mods/sheet-tabs-graph/README.md) |
